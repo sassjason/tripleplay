@@ -682,15 +682,25 @@
     track.innerHTML = '';
     pageIdx = 0; numPages = 0;
 
-    // Keep only current-month events that haven't happened yet
+    // Show upcoming events for ONE month: the current month, or - if nothing is left
+    // this month (e.g. the last days of the month) - the next month that has events,
+    // so the calendar never goes blank while the feed still has upcoming events.
     var today = new Date(); today.setHours(0, 0, 0, 0);
-    var curMonth = today.getMonth();
-    var curYear  = today.getFullYear();
-    events = events.filter(function (ev) {
-      if (!ev.dateiso) return true;
+    function evDay(ev) {
       var p = ev.dateiso.split('-');
-      var evDate = new Date(parseInt(p[0],10), parseInt(p[1],10) - 1, parseInt(p[2],10));
-      return evDate >= today && evDate.getMonth() === curMonth && evDate.getFullYear() === curYear;
+      return new Date(parseInt(p[0],10), parseInt(p[1],10) - 1, parseInt(p[2],10));
+    }
+    var upcoming = events.filter(function (ev) { return !ev.dateiso || evDay(ev) >= today; });
+    var firstDated = null;
+    for (var u = 0; u < upcoming.length; u++) {
+      if (upcoming[u].dateiso && (!firstDated || evDay(upcoming[u]) < firstDated)) firstDated = evDay(upcoming[u]);
+    }
+    var curMonth = firstDated ? firstDated.getMonth()    : today.getMonth();
+    var curYear  = firstDated ? firstDated.getFullYear() : today.getFullYear();
+    events = upcoming.filter(function (ev) {
+      if (!ev.dateiso) return true;
+      var d = evDay(ev);
+      return d.getMonth() === curMonth && d.getFullYear() === curYear;
     });
 
     if (!events.length) { updateDots(0, 0); return; }
