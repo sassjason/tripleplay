@@ -75,8 +75,14 @@
   var layoutObjs = {};                 // src -> { el, loaded, shown }
   // itemSeconds (set in Media Admin) is passed to the layout as ?dwell= so every
   // quote/headline sits that long, overriding the spreadsheet Seconds column.
+  // sigV = content stamp of the pages as of the last auto-reload; appended so the
+  // iframes bypass any stale HTTP cache of the layout HTML after a republish.
+  function stampV() { try { return sessionStorage.getItem("sigV") || ""; } catch (e) { return ""; } }
   function layoutUrl(src, itemSeconds) {
-    return (itemSeconds > 0) ? src + (src.indexOf("?") >= 0 ? "&" : "?") + "dwell=" + (itemSeconds * 1000) : src;
+    var u = src, sep = "?", v = stampV();
+    if (v) { u += sep + "v=" + v; sep = "&"; }
+    if (itemSeconds > 0) u += sep + "dwell=" + (itemSeconds * 1000);
+    return u;
   }
   function ensureLayout(src, itemSeconds) {
     var want = layoutUrl(src, itemSeconds);
@@ -246,6 +252,33 @@
   }
 
   loop();
+
+  // ---- auto-reload when a republished page changes ---------------------------
+  // The carousel keeps layouts resident, so a republished layout (or carousel) would
+  // otherwise not reach a running player until it is restarted. Every ?watch= ms
+  // (default 5 min) re-read the carousel + layout HTML; if any changed, reload.
+  // Only ever reloads on a successful read that differs from the baseline, so a
+  // network blip does nothing. ?watch=0 turns it off.
+  var WATCH_MS = parseInt(qs.get("watch") || "300000", 10);
+  var watchBase = null;
+  function hashStr(s) { var h = 5381; for (var i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0; return (h >>> 0).toString(36); }
+  function watchPages() {
+    var pages = [location.pathname.split("/").pop() || "signage-carousel.html"];
+    Object.keys(layoutObjs).forEach(function (s) { pages.push(s); });
+    return Promise.all(pages.map(function (p) {
+      return fetch(p + (p.indexOf("?") >= 0 ? "&" : "?") + "w=" + Date.now(), { cache: "no-store" })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+        .then(hashStr);
+    })).then(function (hs) { return hashStr(pages.join("|") + hs.join("|")); });
+  }
+  if (WATCH_MS > 0) {
+    setTimeout(function check() {
+      watchPages().then(function (stamp) {
+        if (watchBase === null) { watchBase = stamp; return; }
+        if (stamp !== watchBase) { try { sessionStorage.setItem("sigV", stamp); } catch (e) {} location.reload(); }
+      }).catch(function () {}).then(function () { setTimeout(check, WATCH_MS); });
+    }, 20000);
+  }
 </script>
 </body>
 </html>
