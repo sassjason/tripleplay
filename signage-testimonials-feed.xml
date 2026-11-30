@@ -2,7 +2,30 @@
 <rss version="2.0">
   <channel>
     <title>Testimonials</title>
-    <lastBuildDate>2026-11-22T03:42:36Z</lastBuildDate>
-
+    <lastBuildDate>2026-11-30T22:18:51Z</lastBuildDate>
+    <item>
+      <quote>We had a suite for a birthday celebration. It was such a great, intense game to watch with a group.</quote>
+      <attribution>- Linda /  / Blazers v SAS</attribution>
+      <name>Linda</name>
+      <quoteDate></quoteDate>
+      <source>Blazers v SAS</source>
+      <seconds>20</seconds>
+    </item>
+    <item>
+      <quote>Near the visitor team tunnel, there was an extremely helpful and courteous usher named Tim. He went above and beyond and created an indelible memory for me and my son. He was outstanding and a great representative for the Trail Blazers organization!</quote>
+      <attribution>- Christopher /  / Blazers v SAS</attribution>
+      <name>Christopher</name>
+      <quoteDate></quoteDate>
+      <source>Blazers v SAS</source>
+      <seconds>20</seconds>
+    </item>
+    <item>
+      <quote>The music was great, as was the dog act in between game play. Loved the vibe.</quote>
+      <attribution>- Erika /  / Blazers v GSW</attribution>
+      <name>Erika</name>
+      <quoteDate></quoteDate>
+      <source>Blazers v GSW</source>
+      <seconds>20</seconds>
+    </item>
   </channel>
 </rss>
