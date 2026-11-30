@@ -2,67 +2,7 @@
 <rss version="2.0">
   <channel>
     <title>Moda Center / VMC Events</title>
-    <lastBuildDate>2026-11-22T03:42:27Z</lastBuildDate>
-    <item>
-      <name>Trail Blazers vs. San Antonio Spurs</name>
-      <date>WED NOV 25</date>
-      <time>7:00 PM</time>
-      <venue>Moda Center</venue>
-      <image>img-cache/823e64efc5fa.png</image>
-      <imageorig>https://a.espncdn.com/i/teamlogos/nba/500/sa.png</imageorig>
-      <dateiso>2026-11-25</dateiso>
-      <city>SAN ANTONIO</city>
-    </item>
-    <item>
-      <name>Trail Blazers vs. Golden State Warriors</name>
-      <date>FRI NOV 27</date>
-      <time>6:30 PM</time>
-      <venue>Moda Center</venue>
-      <image>img-cache/9c335286f005.png</image>
-      <imageorig>https://a.espncdn.com/i/teamlogos/nba/500/gs.png</imageorig>
-      <dateiso>2026-11-27</dateiso>
-      <city>GOLDEN STATE</city>
-    </item>
-    <item>
-      <name>Ramon Ayala</name>
-      <date>FRI NOV 27</date>
-      <time>8:30 PM</time>
-      <venue>Veterans Memorial Coliseum</venue>
-      <image>img-cache/2d30175a1e69.jpg</image>
-      <imageorig>https://cdn.prod.website-files.com/62aa5d3f408f1681bc0ddb81/69d3fea1895d9ae80c33bcd0_ramon%20ayala%20web.avif</imageorig>
-      <dateiso>2026-11-27</dateiso>
-      <city>RAMON AYALA</city>
-    </item>
-    <item>
-      <name>Trans-Siberian Orchestra</name>
-      <date>SAT NOV 28</date>
-      <time>3:30 PM</time>
-      <venue>Moda Center</venue>
-      <image>img-cache/b8c7bde1b675.jpg</image>
-      <imageorig>https://cdn.prod.website-files.com/62aa5d3f408f1681bc0ddb81/6a99ed4c221ab17b19dbbbc8_TSO%20Web.jpg</imageorig>
-      <dateiso>2026-11-28</dateiso>
-      <city>TRANS-SIBERIAN ORCHESTRA</city>
-    </item>
-    <item>
-      <name>Winterhawks vs. Everett Silvertips</name>
-      <date>SAT NOV 28</date>
-      <time>6:00 PM</time>
-      <venue>Veterans Memorial Coliseum</venue>
-      <image>img-cache/2ca0d11d439e.png</image>
-      <imageorig>https://assets.leaguestat.com/whl/logos/226.png</imageorig>
-      <dateiso>2026-11-28</dateiso>
-      <city>EVERETT</city>
-    </item>
-    <item>
-      <name>Trail Blazers vs. New Orleans Pelicans</name>
-      <date>SUN NOV 29</date>
-      <time>3:00 PM</time>
-      <venue>Moda Center</venue>
-      <image>img-cache/3e1be0f5d927.png</image>
-      <imageorig>https://a.espncdn.com/i/teamlogos/nba/500/no.png</imageorig>
-      <dateiso>2026-11-29</dateiso>
-      <city>NEW ORLEANS</city>
-    </item>
+    <lastBuildDate>2026-11-30T22:18:42Z</lastBuildDate>
     <item>
       <name>Trail Blazers vs. Minnesota Timberwolves</name>
       <date>TUE DEC 1</date>
@@ -102,6 +42,16 @@
       <imageorig>https://assets.leaguestat.com/whl/logos/227.png</imageorig>
       <dateiso>2026-12-05</dateiso>
       <city>VICTORIA</city>
+    </item>
+    <item>
+      <name>Trail Blazers vs. Memphis Grizzlies</name>
+      <date>SAT DEC 5</date>
+      <time>7:00 PM</time>
+      <venue>Moda Center</venue>
+      <image>img-cache/48dc181ae42c.png</image>
+      <imageorig>https://a.espncdn.com/i/teamlogos/nba/500/mem.png</imageorig>
+      <dateiso>2026-12-05</dateiso>
+      <city>MEMPHIS</city>
     </item>
     <item>
       <name>Max McNown</name>
@@ -242,6 +192,56 @@
       <imageorig>https://a.espncdn.com/i/teamlogos/nba/500/orl.png</imageorig>
       <dateiso>2027-01-12</dateiso>
       <city>ORLANDO</city>
+    </item>
+    <item>
+      <name>Trail Blazers vs. Los Angeles Lakers</name>
+      <date>WED JAN 13</date>
+      <time>7:00 PM</time>
+      <venue>Moda Center</venue>
+      <image>img-cache/40539ceeca29.png</image>
+      <imageorig>https://a.espncdn.com/i/teamlogos/nba/500/lal.png</imageorig>
+      <dateiso>2027-01-13</dateiso>
+      <city>LOS ANGELES</city>
+    </item>
+    <item>
+      <name>Winterhawks vs. Lethbridge Hurricanes</name>
+      <date>WED JAN 13</date>
+      <time>7:00 PM</time>
+      <venue>Veterans Memorial Coliseum</venue>
+      <image>img-cache/85994570d2e8.png</image>
+      <imageorig>https://assets.leaguestat.com/whl/logos/205.png</imageorig>
+      <dateiso>2027-01-13</dateiso>
+      <city>LETHBRIDGE</city>
+    </item>
+    <item>
+      <name>Trail Blazers vs. Sacramento Kings</name>
+      <date>FRI JAN 15</date>
+      <time>7:00 PM</time>
+      <venue>Moda Center</venue>
+      <image>img-cache/b92bbfa55720.png</image>
+      <imageorig>https://a.espncdn.com/i/teamlogos/nba/500/sac.png</imageorig>
+      <dateiso>2027-01-15</dateiso>
+      <city>SACRAMENTO</city>
+    </item>
+    <item>
+      <name>Winterhawks vs. Vancouver Giants</name>
+      <date>SAT JAN 16</date>
+      <time>6:00 PM</time>
+      <venue>Veterans Memorial Coliseum</venue>
+      <image>img-cache/834ee5326f06.png</image>
+      <imageorig>https://assets.leaguestat.com/whl/logos/223.png</imageorig>
+      <dateiso>2027-01-16</dateiso>
+      <city>VANCOUVER</city>
+    </item>
+    <item>
+      <name>Winterhawks vs. Penticton Vees</name>
+      <date>MON JAN 18</date>
+      <time>3:00 PM</time>
+      <venue>Veterans Memorial Coliseum</venue>
+      <image>img-cache/c0fde9647246.png</image>
+      <imageorig>https://assets.leaguestat.com/whl/logos/50x50/277.png</imageorig>
+      <dateiso>2027-01-18</dateiso>
+      <city>PENTICTON</city>
     </item>
   </channel>
 </rss>
