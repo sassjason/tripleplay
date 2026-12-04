@@ -2,60 +2,78 @@
 <rss version="2.0">
   <channel>
     <title>Upcoming Events</title>
-    <lastBuildDate>2026-11-22T03:42:16Z</lastBuildDate>
+    <lastBuildDate>2026-12-04T20:38:42Z</lastBuildDate>
     <item>
-      <name>Trail Blazers vs. San Antonio Spurs</name>
-      <date>WED NOV 25</date>
-      <time>7:00 PM</time>
-      <venue>Moda Center</venue>
-      <dateiso>2026-11-25</dateiso>
-      <home>true</home>
-      <city>SAN ANTONIO</city>
-    </item>
-    <item>
-      <name>Ramon Ayala</name>
-      <date>FRI NOV 27</date>
-      <time></time>
+      <name>Winterhawks vs. Victoria Royals</name>
+      <date>FRI DEC 4</date>
+      <time>19:00:00</time>
       <venue>Veterans Memorial Coliseum</venue>
-      <dateiso>2026-11-27</dateiso>
+      <dateiso>2026-12-04</dateiso>
       <home>true</home>
-      <city>RAMON AYALA</city>
+      <city>VICTORIA</city>
     </item>
     <item>
-      <name>Trail Blazers vs. Golden State Warriors</name>
-      <date>FRI NOV 27</date>
-      <time>6:30 PM</time>
-      <venue>Moda Center</venue>
-      <dateiso>2026-11-27</dateiso>
-      <home>true</home>
-      <city>GOLDEN STATE</city>
-    </item>
-    <item>
-      <name>Trans-Siberian Orchestra</name>
-      <date>SAT NOV 28</date>
-      <time></time>
-      <venue>Moda Center</venue>
-      <dateiso>2026-11-28</dateiso>
-      <home>true</home>
-      <city>TRANS-SIBERIAN ORCHESTRA</city>
-    </item>
-    <item>
-      <name>Winterhawks vs. Everett Silvertips</name>
-      <date>SAT NOV 28</date>
+      <name>Winterhawks vs. Victoria Royals</name>
+      <date>SAT DEC 5</date>
       <time>18:00:00</time>
       <venue>Veterans Memorial Coliseum</venue>
-      <dateiso>2026-11-28</dateiso>
+      <dateiso>2026-12-05</dateiso>
       <home>true</home>
-      <city>EVERETT</city>
+      <city>VICTORIA</city>
     </item>
     <item>
-      <name>Trail Blazers vs. New Orleans Pelicans</name>
-      <date>SUN NOV 29</date>
-      <time>3:00 PM</time>
+      <name>Trail Blazers vs. Memphis Grizzlies</name>
+      <date>SAT DEC 5</date>
+      <time>7:00 PM</time>
       <venue>Moda Center</venue>
-      <dateiso>2026-11-29</dateiso>
+      <dateiso>2026-12-05</dateiso>
       <home>true</home>
-      <city>NEW ORLEANS</city>
+      <city>MEMPHIS</city>
+    </item>
+    <item>
+      <name>Max McNown</name>
+      <date>SUN DEC 6</date>
+      <time></time>
+      <venue>Veterans Memorial Coliseum</venue>
+      <dateiso>2026-12-06</dateiso>
+      <home>true</home>
+      <city>MAX MCNOWN</city>
+    </item>
+    <item>
+      <name>Winterhawks vs. Calgary Hitmen</name>
+      <date>SAT DEC 12</date>
+      <time>18:00:00</time>
+      <venue>Veterans Memorial Coliseum</venue>
+      <dateiso>2026-12-12</dateiso>
+      <home>true</home>
+      <city>CALGARY</city>
+    </item>
+    <item>
+      <name>Trail Blazers vs. Atlanta Hawks</name>
+      <date>SAT DEC 12</date>
+      <time>7:00 PM</time>
+      <venue>Moda Center</venue>
+      <dateiso>2026-12-12</dateiso>
+      <home>true</home>
+      <city>ATLANTA</city>
+    </item>
+    <item>
+      <name>Winterhawks vs. Seattle Thunderbirds</name>
+      <date>SUN DEC 13</date>
+      <time>16:00:00</time>
+      <venue>Veterans Memorial Coliseum</venue>
+      <dateiso>2026-12-13</dateiso>
+      <home>true</home>
+      <city>SEATTLE</city>
+    </item>
+    <item>
+      <name>Trail Blazers vs. Denver Nuggets</name>
+      <date>TUE DEC 15</date>
+      <time>8:00 PM</time>
+      <venue>Moda Center</venue>
+      <dateiso>2026-12-15</dateiso>
+      <home>true</home>
+      <city>DENVER</city>
     </item>
   </channel>
 </rss>
