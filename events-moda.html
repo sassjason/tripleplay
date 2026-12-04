@@ -681,6 +681,7 @@
     stopCycle();
     track.innerHTML = '';
     pageIdx = 0; numPages = 0;
+    lastRenderDay = dayStamp(Date.now());   // remember which day this draw is for
 
     // Show upcoming events for ONE month: the current month, or - if nothing is left
     // this month (e.g. the last days of the month) - the next month that has events,
@@ -816,6 +817,7 @@
     el.style.display = 'block';
   }
 
+  var lastRenderDay = '';   // day stamp of the last draw (see dayStamp)
   var lastXml  = null;   // last feed text rendered
   var lastLoad = 0;      // time of last feed fetch
   var inFlight = false;  // a fetch is already running
@@ -846,7 +848,9 @@
         lastLoad = Date.now();
         document.getElementById('err').style.display = 'none';
         writeCache(xml);
-        if (xml === lastXml) return;          // feed unchanged -> keep current DOM, no rebuild / image reload
+        // feed unchanged AND still the same day -> keep current DOM, no rebuild / image reload.
+        // (After midnight we must redraw even if the feed is identical, to drop past events / roll the month.)
+        if (xml === lastXml && lastRenderDay === dayStamp(Date.now())) return;
         lastXml = xml;
         render(parseFeed(xml));
       })
@@ -861,7 +865,13 @@
     catch (e) { lastXml = null; cached = null; }
   }
   if (!cacheIsFresh(cached)) load();
-  setInterval(function () { if (!cacheIsFresh(readCache())) load(); }, 600000);   // overnight rollover while left running
+  setInterval(function () {                                                        // overnight rollover while left running
+    if (!cacheIsFresh(readCache())) load();
+    // Even if the fetch fails/is skipped, redraw from the saved feed once the day has changed.
+    if (lastXml && lastRenderDay && lastRenderDay !== dayStamp(Date.now())) {
+      try { render(parseFeed(lastXml)); } catch (e) {}
+    }
+  }, 600000);
 
   // The carousel says "show" every lap: only re-check the feed if it's been a while.
   function restartCycle() {            // back to page 1 and restart the 15s page timer (no refetch, no rebuild)
