@@ -2,27 +2,7 @@
 <rss version="2.0">
   <channel>
     <title>Moda Center / VMC Events</title>
-    <lastBuildDate>2026-11-30T22:35:33Z</lastBuildDate>
-    <item>
-      <name>Trail Blazers vs. Minnesota Timberwolves</name>
-      <date>TUE DEC 1</date>
-      <time>8:00 PM</time>
-      <venue>Moda Center</venue>
-      <image>img-cache/03e49ad8c834.png</image>
-      <imageorig>https://a.espncdn.com/i/teamlogos/nba/500/min.png</imageorig>
-      <dateiso>2026-12-01</dateiso>
-      <city>MINNESOTA</city>
-    </item>
-    <item>
-      <name>Trail Blazers vs. Utah Jazz</name>
-      <date>THU DEC 3</date>
-      <time>7:00 PM</time>
-      <venue>Moda Center</venue>
-      <image>img-cache/f341538794c3.png</image>
-      <imageorig>https://a.espncdn.com/i/teamlogos/nba/500/utah.png</imageorig>
-      <dateiso>2026-12-03</dateiso>
-      <city>UTAH</city>
-    </item>
+    <lastBuildDate>2026-12-04T20:38:55Z</lastBuildDate>
     <item>
       <name>Winterhawks vs. Victoria Royals</name>
       <date>FRI DEC 4</date>
@@ -242,6 +222,26 @@
       <imageorig>https://assets.leaguestat.com/whl/logos/50x50/277.png</imageorig>
       <dateiso>2027-01-18</dateiso>
       <city>PENTICTON</city>
+    </item>
+    <item>
+      <name>Ram PBR Portland</name>
+      <date>FRI JAN 22</date>
+      <time>7:00 PM</time>
+      <venue>Moda Center</venue>
+      <image>img-cache/714a17cfb85a.jpg</image>
+      <imageorig>https://cdn.prod.website-files.com/62aa5d3f408f1681bc0ddb81/6a986a49d6ef72739f221594_pbrweb.jpg</imageorig>
+      <dateiso>2027-01-22</dateiso>
+      <city>RAM PBR PORTLAND</city>
+    </item>
+    <item>
+      <name>Winterhawks vs. Red Deer Rebels</name>
+      <date>SAT JAN 23</date>
+      <time>6:00 PM</time>
+      <venue>Veterans Memorial Coliseum</venue>
+      <image>img-cache/40a7765a3518.png</image>
+      <imageorig>https://assets.leaguestat.com/whl/logos/211.png</imageorig>
+      <dateiso>2027-01-23</dateiso>
+      <city>RED DEER</city>
     </item>
   </channel>
 </rss>
